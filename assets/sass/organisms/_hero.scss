@@ -18,12 +18,14 @@
     margin-bottom: $spacing-md;
     text-transform: uppercase;
     letter-spacing: 0.05em;
+    color: $color-white !important;
 }
 
 .hero-subtitle {
     font-size: 1.1rem;
     margin-bottom: $spacing-lg;
     opacity: 0.8;
+    color: $color-white !important;
 }
 
 @media (max-width: 767px) {

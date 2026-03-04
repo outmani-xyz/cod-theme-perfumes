@@ -5,7 +5,7 @@
  * 
  * Unifies the design of category and shop pages with a Sidebar.
  *
- * @package khutwa
+ * @package perfums
  */
 
 defined('ABSPATH') || exit;

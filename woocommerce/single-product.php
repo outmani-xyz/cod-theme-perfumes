@@ -3,7 +3,7 @@
 /**
  * Single Product page logic
  *
- * @package khutwa
+ * @package perfums
  */
 
 if (! defined('ABSPATH')) {

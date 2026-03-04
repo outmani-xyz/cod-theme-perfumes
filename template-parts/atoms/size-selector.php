@@ -3,7 +3,7 @@
 /**
  * Native Size Selector Atom
  *
- * @package khutwa
+ * @package perfums
  */
 
 global $product;

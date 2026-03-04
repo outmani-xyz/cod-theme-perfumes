@@ -3,7 +3,7 @@
 /**
  * Price Atom
  *
- * @package khutwa
+ * @package perfums
  */
 
 $product = $args['product'] ?? null;

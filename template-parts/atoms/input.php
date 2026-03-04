@@ -3,7 +3,7 @@
 /**
  * Input Atom
  *
- * @package khutwa
+ * @package perfums
  */
 
 $type = $args['type'] ?? 'text';

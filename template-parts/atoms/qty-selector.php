@@ -3,7 +3,7 @@
 /**
  * Quantity Selector Atom
  *
- * @package khutwa
+ * @package perfums
  */
 
 $value = $args['value'] ?? 1;

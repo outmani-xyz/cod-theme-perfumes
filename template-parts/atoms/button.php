@@ -3,7 +3,7 @@
 /**
  * Button Atom
  *
- * @package khutwa
+ * @package perfums
  */
 
 $text = $args['text'] ?? 'Commander';

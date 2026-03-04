@@ -3,7 +3,7 @@
 /**
  * Product Title Atom
  *
- * @package khutwa
+ * @package perfums
  */
 
 $title = $args['title'] ?? 'Sabot Traditionnel';

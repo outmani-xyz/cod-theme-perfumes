@@ -1,9 +1,9 @@
 # Copyright (C) 2026 https://outmani.me
-# This file is distributed under the same license as the khutwa theme.
+# This file is distributed under the same license as the perfums theme.
 msgid ""
 msgstr ""
-"Project-Id-Version: khutwa 1.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/khutwa\n"
+"Project-Id-Version: perfums 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/perfums\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Arabic <ar@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -12,17 +12,17 @@ msgstr ""
 "POT-Creation-Date: 2026-02-27T19:48:55+00:00\n"
 "PO-Revision-Date: 2026-02-27 20:13+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
-"X-Domain: khutwa\n"
+"X-Domain: perfums\n"
 
 #. Theme Name of the theme
 #: style.css
-msgid "khutwa"
-msgstr "khutwa"
+msgid "perfums"
+msgstr "perfums"
 
 #. Description of the theme
 #: style.css
-msgid "A minimal, mobile-first WordPress theme for the khutwa abaya brand."
-msgstr "قالب ووردبريس بسيط ومصمم للجوال أولاً لعلامة khutwa للعبايات."
+msgid "A minimal, mobile-first WordPress theme for the perfums abaya brand."
+msgstr "قالب ووردبريس بسيط ومصمم للجوال أولاً لعلامة perfums للعبايات."
 
 #. Author of the theme
 #: style.css

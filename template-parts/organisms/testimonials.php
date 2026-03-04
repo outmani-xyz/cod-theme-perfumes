@@ -3,7 +3,7 @@
 /**
  * Testimonials Organism
  *
- * @package khutwa
+ * @package perfums
  */
 
 $testimonial_class = get_theme_mod('testimonial_layout_class', 'bg-white shadow-sm border rounded-3 p-4');
@@ -11,7 +11,7 @@ $testimonial_class = get_theme_mod('testimonial_layout_class', 'bg-white shadow-
 
 <section class="testimonials-section py-5 bg-light border-top border-bottom">
     <div class="container container-narrow">
-        <h2 class="section-title text-center mb-5"><?php _e('What Our Customers Say', 'khutwa'); ?></h2>
+        <h2 class="section-title text-center mb-5"><?php _e('What Our Customers Say', 'perfums'); ?></h2>
         <div class="row g-4">
             <?php for ($i = 1; $i <= 3; $i++) :
                 $text = get_theme_mod("testimonial_{$i}_text");
@@ -20,12 +20,12 @@ $testimonial_class = get_theme_mod('testimonial_layout_class', 'bg-white shadow-
                 if (!$text && !$author) {
                     // Fallback to defaults if customizer is empty
                     $defaults_text = array(
-                        1 => __("La qualité du cuir est exceptionnelle. Une babouche qui allie confort et élégance, je recommande vivement !", 'khutwa'),
-                        2 => __("Envoi rapide et soigné. On sent que c'est du fait main avec passion. J'adore mes sabots.", 'khutwa'),
-                        3 => __("Minimaliste et chic. C'est exactement ce que je cherchais pour mes tenues quotidiennes.", 'khutwa'),
+                        1 => __("La qualité du cuir est exceptionnelle. Une babouche qui allie confort et élégance, je recommande vivement !", 'perfums'),
+                        2 => __("Envoi rapide et soigné. On sent que c'est du fait main avec passion. J'adore mes sabots.", 'perfums'),
+                        3 => __("Minimaliste et chic. C'est exactement ce que je cherchais pour mes tenues quotidiennes.", 'perfums'),
                     );
-                    $defaults_author = array(1 => __("Sarah B.", 'khutwa'), 2 => __("Mehdi A.", 'khutwa'), 3 => __("Imane T.", 'khutwa'));
-                    $defaults_location = array(1 => __("Casablanca", 'khutwa'), 2 => __("Rabat", 'khutwa'), 3 => __("Marrakech", 'khutwa'));
+                    $defaults_author = array(1 => __("Sarah B.", 'perfums'), 2 => __("Mehdi A.", 'perfums'), 3 => __("Imane T.", 'perfums'));
+                    $defaults_location = array(1 => __("Casablanca", 'perfums'), 2 => __("Rabat", 'perfums'), 3 => __("Marrakech", 'perfums'));
 
                     $text = $defaults_text[$i];
                     $author = $defaults_author[$i];

@@ -3,7 +3,7 @@
 /**
  * Template Name: Home Page
  *
- * @package khutwa
+ * @package perfums
  */
 
 get_header(); ?>
@@ -22,19 +22,19 @@ get_header(); ?>
     ));
 
     get_template_part('template-parts/organisms/product-grid', '', array(
-        'title' => __('TOP POPULAR', 'khutwa'),
+        'title' => __('TOP POPULAR', 'perfums'),
         'products' => $popular_products
     ));
 
     // 3. Best Sellers
     get_template_part('template-parts/organisms/product-grid', '', array(
-        'title' => __('BEST SELLERS', 'khutwa'),
+        'title' => __('BEST SELLERS', 'perfums'),
         'products' => $popular_products // Reusing for now
     ));
 
     // 4. Promotions
     get_template_part('template-parts/organisms/product-grid', '', array(
-        'title' => __('PROMOTIONS', 'khutwa'),
+        'title' => __('PROMOTIONS', 'perfums'),
         'products' => $popular_products // Reusing for now
     ));
     ?>

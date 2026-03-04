@@ -3,7 +3,7 @@
 /**
  * Product loop start
  *
- * @package khutwa
+ * @package perfums
  */
 
 if (! defined('ABSPATH')) {
